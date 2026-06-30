@@ -1,0 +1,43 @@
+# Database
+*.sql
+database.sql
+
+# Config
+includes/config.php
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+error.log
+access.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Uploads
+uploads/
+assets/images/uploads/
+
+# Node modules (if using npm)
+node_modules/
+package-lock.json
+
+# Composer (if using composer)
+vendor/
+composer.lock
+
+# Environment files
+.env
+.env.local
